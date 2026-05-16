@@ -1,0 +1,57 @@
+smart_default: true
+schema_version: '5.0'
+user_preferences:
+  language: English
+  timezone: '[TODO: Replace with user''s timezone, e.g., ''America/New_York'', ''Europe/Berlin'']'
+  date_format: YYYY-MM-DD
+  auto_install_packages: null
+  system:
+    python_cmd: '[TODO: Replace with ''python'' or ''python3'' depending on system]'
+onboarding:
+  status: in_progress
+  in_progress_skill: quick-start
+  language_preference: null
+  path_chosen: quick_start
+  quick_start_state:
+    step_completed: 0
+    intention_captured: false
+    first_build_created: false
+    planning_experienced: false
+    workspace_created: false
+    hi_menu_taught: false
+  complete_setup_state:
+    step_completed: 0
+    files_uploaded: false
+    file_analysis_done: false
+    role_captured: false
+    goals_captured: false
+    roadmap_created: false
+    workspace_created: false
+    first_build_created: false
+    hi_menu_taught: false
+  started_at: '2026-05-16T22:35:37.060483'
+  completed_at: null
+first_encounters:
+  build_created: false
+  skill_loaded: false
+  workspace_used: false
+  memory_updated: false
+  close_session_used: false
+anti_patterns_warned:
+  repeated_build_pattern: false
+learning_tracker:
+  session_count: 0
+  completed:
+    quick_start: false
+    complete_setup: false
+    how_nexus_works: false
+    learn_integrations: false
+    learn_builds: false
+    learn_skills: false
+    learn_nexus: false
+    learn_memory: false
+  dismissed: []
+  last_suggested: null
+  suggestion_preference: normal
+created: null
+updated: null
